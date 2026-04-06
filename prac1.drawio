@@ -1,0 +1,136 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 OPR/124.0.0.0 (Edition Yx GX)" version="29.6.1">
+  <diagram name="Страница-1" id="sF55CsbDjoFSCdCN4ytu">
+    <mxGraphModel dx="1424" dy="559" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-1" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Presentation Layer" vertex="1">
+          <mxGeometry height="400" width="206" x="-20" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-7" parent="hooq2CBnGNs1vyKZ88gw-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Модуль регистрации инцидентов" vertex="1">
+          <mxGeometry height="85" width="140" x="33" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-8" parent="hooq2CBnGNs1vyKZ88gw-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Модуль просмотра инцидентов" vertex="1">
+          <mxGeometry height="80" width="142" x="32" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-9" parent="hooq2CBnGNs1vyKZ88gw-1" style="rounded=0;whiteSpace=wrap;html=1;" value="Модуль управления патрулями через консольное меню" vertex="1">
+          <mxGeometry height="90" width="142" x="32" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-2" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Business Logic Layer" vertex="1">
+          <mxGeometry height="400" width="200" x="347" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-116" edge="1" parent="hooq2CBnGNs1vyKZ88gw-2" source="hooq2CBnGNs1vyKZ88gw-4" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="hooq2CBnGNs1vyKZ88gw-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-119" edge="1" parent="hooq2CBnGNs1vyKZ88gw-2" source="hooq2CBnGNs1vyKZ88gw-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="hooq2CBnGNs1vyKZ88gw-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="135" y="139" />
+              <mxPoint x="185" y="139" />
+              <mxPoint x="185" y="254" />
+              <mxPoint x="135" y="254" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-4" parent="hooq2CBnGNs1vyKZ88gw-2" style="rounded=0;whiteSpace=wrap;html=1;" value="Модуль управления инцидентами" vertex="1">
+          <mxGeometry height="80" width="141" x="29.5" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-117" edge="1" parent="hooq2CBnGNs1vyKZ88gw-2" source="hooq2CBnGNs1vyKZ88gw-5" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="hooq2CBnGNs1vyKZ88gw-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-5" parent="hooq2CBnGNs1vyKZ88gw-2" style="rounded=0;whiteSpace=wrap;html=1;" value="Модуль назначения патруля" vertex="1">
+          <mxGeometry height="80" width="140" x="30" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-94" edge="1" parent="hooq2CBnGNs1vyKZ88gw-2" source="hooq2CBnGNs1vyKZ88gw-6" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;fontSize=12;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160.35294117647072" y="330.41176470588243" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-6" parent="hooq2CBnGNs1vyKZ88gw-2" style="rounded=0;whiteSpace=wrap;html=1;" value="Модуль обработки статусов" vertex="1">
+          <mxGeometry height="100" width="140" x="30" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-3" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Data Access Layer" vertex="1">
+          <mxGeometry height="400" width="200" x="700" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-120" edge="1" parent="hooq2CBnGNs1vyKZ88gw-3" source="hooq2CBnGNs1vyKZ88gw-90" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="hooq2CBnGNs1vyKZ88gw-92">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-90" parent="hooq2CBnGNs1vyKZ88gw-3" style="shape=datastore;whiteSpace=wrap;html=1;" value="Таблица Incidents" vertex="1">
+          <mxGeometry height="102" width="96" x="52" y="32" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-92" parent="hooq2CBnGNs1vyKZ88gw-3" style="shape=datastore;whiteSpace=wrap;html=1;" value="Таблица PatrolTasks" vertex="1">
+          <mxGeometry height="97" width="92" x="54" y="169" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-93" parent="hooq2CBnGNs1vyKZ88gw-3" style="shape=datastore;whiteSpace=wrap;html=1;" value="Таблица AuditLog" vertex="1">
+          <mxGeometry height="91" width="94" x="53" y="282" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-97" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="186" y="180" as="sourcePoint" />
+            <mxPoint x="346" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-101" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;передача данных о новом инциденте&lt;/font&gt;" vertex="1">
+          <mxGeometry height="56" width="141" x="193" y="131" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-103" edge="1" parent="1" source="hooq2CBnGNs1vyKZ88gw-1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="228" y="320" />
+              <mxPoint x="228" y="205" />
+            </Array>
+            <mxPoint x="185" y="370" as="sourcePoint" />
+            <mxPoint x="347" y="205" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-104" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;запрос/ответ инцидентов&lt;/font&gt;" vertex="1">
+          <mxGeometry height="23" width="116" x="229" y="217" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-105" edge="1" parent="1" source="hooq2CBnGNs1vyKZ88gw-1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="hooq2CBnGNs1vyKZ88gw-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="186" y="402" />
+              <mxPoint x="315" y="402" />
+              <mxPoint x="315" y="320" />
+            </Array>
+            <mxPoint x="310" y="320" as="sourcePoint" />
+            <mxPoint x="360" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-106" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="186" y="457" as="sourcePoint" />
+            <mxPoint x="347" y="457" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-107" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;назначения патруля&lt;/font&gt;" vertex="1">
+          <mxGeometry height="23" width="116" x="193" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-108" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;изменение статуса инцидента&lt;/font&gt;" vertex="1">
+          <mxGeometry height="23" width="116" x="205.5" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-111" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="547" y="193" as="sourcePoint" />
+            <mxPoint x="700" y="193" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-112" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;запись и обновление информации об инциденте/отправка данных об инциденте&lt;/font&gt;" vertex="1">
+          <mxGeometry height="23" width="131" x="558" y="139" as="geometry" />
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-113" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;edgeStyle=orthogonalEdgeStyle;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="700" y="446" />
+            </Array>
+            <mxPoint x="547" y="446" as="sourcePoint" />
+            <mxPoint x="700" y="446" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hooq2CBnGNs1vyKZ88gw-114" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;запись/получение истории действий&lt;/font&gt;" vertex="1">
+          <mxGeometry height="23" width="131" x="558" y="403" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

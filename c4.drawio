@@ -1,0 +1,148 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 OPR/124.0.0.0 (Edition Yx GX)" version="29.6.3">
+  <diagram name="Page-1" id="e56a1550-8fbb-45ad-956c-1786394a9013">
+    <mxGraphModel dx="1420" dy="950" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1100" pageHeight="850" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pDtXvRneFlfMhMKr0o11-5" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Context" vertex="1">
+          <mxGeometry height="340" width="280" x="40" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-1" parent="pDtXvRneFlfMhMKr0o11-5" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="135" width="72.5" x="103.75" y="102.5" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-32" parent="pDtXvRneFlfMhMKr0o11-5" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Пользователь" vertex="1">
+          <mxGeometry height="30" width="60" x="115" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="pDtXvRneFlfMhMKr0o11-8" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Container" vertex="1">
+          <mxGeometry height="340" width="280" x="360" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-4" parent="pDtXvRneFlfMhMKr0o11-8" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 13px;&quot;&gt;Консольный интерфейс (frontend)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="50" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-6" parent="pDtXvRneFlfMhMKr0o11-8" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Хранилище данных в памяти&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-5" parent="pDtXvRneFlfMhMKr0o11-8" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Сервис обработки инцидентов (backend)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-21" edge="1" parent="pDtXvRneFlfMhMKr0o11-8" source="xQurWO_14HA2M_S0I2Fo-6" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="xQurWO_14HA2M_S0I2Fo-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="110" y="190" as="sourcePoint" />
+            <mxPoint x="160" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-27" edge="1" parent="pDtXvRneFlfMhMKr0o11-8" source="xQurWO_14HA2M_S0I2Fo-5" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;" target="xQurWO_14HA2M_S0I2Fo-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="200" as="sourcePoint" />
+            <mxPoint x="120" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pDtXvRneFlfMhMKr0o11-9" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Component" vertex="1">
+          <mxGeometry height="340" width="280" x="680" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-7" parent="pDtXvRneFlfMhMKr0o11-9" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Presentation Layer (UI)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="10" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-8" parent="pDtXvRneFlfMhMKr0o11-9" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Data Access Layer (хранение в памяти, обновление записей)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="10" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-9" parent="pDtXvRneFlfMhMKr0o11-9" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Business Logic Layer (валидация данных, действия с инцидентами, назначение патрулей)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="120" x="10" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-28" parent="pDtXvRneFlfMhMKr0o11-9" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Domain Models (структуры данных Incident, PatrolTask)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="150" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-29" parent="pDtXvRneFlfMhMKr0o11-9" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Database&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="150" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-39" edge="1" parent="pDtXvRneFlfMhMKr0o11-9" source="xQurWO_14HA2M_S0I2Fo-7" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xQurWO_14HA2M_S0I2Fo-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="20" y="210" as="sourcePoint" />
+            <mxPoint x="70" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-40" edge="1" parent="pDtXvRneFlfMhMKr0o11-9" source="xQurWO_14HA2M_S0I2Fo-9" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="xQurWO_14HA2M_S0I2Fo-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="70" y="200" as="sourcePoint" />
+            <mxPoint x="70" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-42" edge="1" parent="pDtXvRneFlfMhMKr0o11-9" source="xQurWO_14HA2M_S0I2Fo-8" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="xQurWO_14HA2M_S0I2Fo-29" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="20" y="210" as="sourcePoint" />
+            <mxPoint x="70" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-43" edge="1" parent="pDtXvRneFlfMhMKr0o11-9" source="xQurWO_14HA2M_S0I2Fo-9" style="endArrow=classic;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="xQurWO_14HA2M_S0I2Fo-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="20" y="210" as="sourcePoint" />
+            <mxPoint x="70" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-44" edge="1" parent="pDtXvRneFlfMhMKr0o11-9" source="xQurWO_14HA2M_S0I2Fo-28" style="endArrow=classic;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="xQurWO_14HA2M_S0I2Fo-29" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="20" y="210" as="sourcePoint" />
+            <mxPoint x="70" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-33" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Code" vertex="1">
+          <mxGeometry height="340" width="320" x="1000" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="uure76Ot-9SHMv7Xoyka-1" edge="1" parent="xQurWO_14HA2M_S0I2Fo-33" source="xQurWO_14HA2M_S0I2Fo-34" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="xQurWO_14HA2M_S0I2Fo-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-34" parent="xQurWO_14HA2M_S0I2Fo-33" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;UI (модуль пользовательского взаимодействия)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-35" parent="xQurWO_14HA2M_S0I2Fo-33" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Инцидент (сущность инцидента)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="uure76Ot-9SHMv7Xoyka-2" edge="1" parent="xQurWO_14HA2M_S0I2Fo-33" source="xQurWO_14HA2M_S0I2Fo-36" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="xQurWO_14HA2M_S0I2Fo-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uure76Ot-9SHMv7Xoyka-4" edge="1" parent="xQurWO_14HA2M_S0I2Fo-33" source="xQurWO_14HA2M_S0I2Fo-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="xQurWO_14HA2M_S0I2Fo-38">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="130" />
+              <mxPoint x="310" y="130" />
+              <mxPoint x="310" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-36" parent="xQurWO_14HA2M_S0I2Fo-33" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Сервис безопасности (модуль бизнес-логики инцидентов)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uure76Ot-9SHMv7Xoyka-5" edge="1" parent="xQurWO_14HA2M_S0I2Fo-33" source="xQurWO_14HA2M_S0I2Fo-37" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="xQurWO_14HA2M_S0I2Fo-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uure76Ot-9SHMv7Xoyka-6" edge="1" parent="xQurWO_14HA2M_S0I2Fo-33" source="xQurWO_14HA2M_S0I2Fo-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;startSize=8;endSize=8;" target="xQurWO_14HA2M_S0I2Fo-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-37" parent="xQurWO_14HA2M_S0I2Fo-33" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Репозиторий безопасности (хранение и доступ к данным)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="xQurWO_14HA2M_S0I2Fo-38" parent="xQurWO_14HA2M_S0I2Fo-33" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font face=&quot;Times New Roman&quot;&gt;&lt;span style=&quot;font-size: 13px;&quot;&gt;Патрульная задача (сущность патрульной задачи)&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="110" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="uure76Ot-9SHMv7Xoyka-7" edge="1" parent="1" source="pDtXvRneFlfMhMKr0o11-5" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="240" as="sourcePoint" />
+            <mxPoint x="360" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uure76Ot-9SHMv7Xoyka-8" edge="1" parent="1" source="pDtXvRneFlfMhMKr0o11-8" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="pDtXvRneFlfMhMKr0o11-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="480" y="240" as="sourcePoint" />
+            <mxPoint x="530" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uure76Ot-9SHMv7Xoyka-9" edge="1" parent="1" source="pDtXvRneFlfMhMKr0o11-9" style="endArrow=classic;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="xQurWO_14HA2M_S0I2Fo-33" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="880" y="230" as="sourcePoint" />
+            <mxPoint x="930" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
